@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigQuery Release Notes</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <header>
+        <h1>BigQuery Release Notes</h1>
+        <div class="controls">
+            <button id="refresh-btn">
+                <span id="spinner" class="spinner hidden"></span>
+                <span id="refresh-label">Refresh</span>
+            </button>
+            <button id="tweet-btn" disabled>Tweet selected</button>
+        </div>
+    </header>
+    <main>
+        <p id="status" class="status"></p>
+        <div id="notes"></div>
+    </main>
+    <script src="/static/script.js"></script>
+</body>
+</html>
